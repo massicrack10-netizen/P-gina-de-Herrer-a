@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Herrería y Sanitaria FB — Fabricación y reparación de estructuras metálicas, plomería e instalaciones sanitarias en Montevideo. Urgencias 24 hs. Presupuesto sin costo." />
+  <title>Herrería y Sanitaria FB — Montevideo, Uruguay</title>
+
+  <!-- Preload hero image -->
+  <link rel="preload" as="image" href="assets/img/hero.jpg" fetchpriority="high" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" />
+
+  <link rel="stylesheet" href="styles.css?v=20260518" />
+</head>
+<body>
+
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <!-- ═══════════════════════════════════════════════════════
+       1. NAV FIJA
+  ═══════════════════════════════════════════════════════ -->
+  <header class="nav" id="nav" role="banner">
+    <div class="nav-inner container">
+      <a href="#inicio" class="nav-logo" aria-label="Herrería y Sanitaria FB — inicio">
+        <span class="nav-logo-icon" aria-hidden="true">⚙</span>
+        <span class="nav-logo-text">Herrería &amp; Sanitaria <strong>FB</strong></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#trabajos" class="nav-link">Trabajos</a>
+        <a href="#por-que" class="nav-link">Por qué elegirnos</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+      <a href="tel:+59893988427" class="btn btn-primary nav-cta">Llamar ahora</a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-mobile">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="nav-mobile" id="nav-mobile" aria-hidden="true">
+      <a href="#servicios" class="nav-mobile-link">Servicios</a>
+      <a href="#trabajos" class="nav-mobile-link">Trabajos</a>
+      <a href="#por-que" class="nav-mobile-link">Por qué elegirnos</a>
+      <a href="#contacto" class="nav-mobile-link">Contacto</a>
+      <a href="tel:+59893988427" class="btn btn-primary nav-mobile-cta">Llamar ahora</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ═══════════════════════════════════════════════════════
+         2. HERO
+    ═══════════════════════════════════════════════════════ -->
+    <section class="hero" id="inicio" aria-label="Cabecera principal">
+      <div class="hero-bg">
+        <img src="assets/img/hero.jpg" alt="Taller de herrería industrial" fetchpriority="high" loading="eager" class="hero-bg-img" />
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-grain" aria-hidden="true"></div>
+      </div>
+      <div class="hero-content container">
+        <p class="hero-eyebrow">Montevideo, Uruguay · 24 hs</p>
+        <h1 class="hero-title">
+          Herrería y Plomería<br />profesional —<br />
+          <span class="hero-title-accent">Urgencias 24 hs</span><br />
+          en Montevideo.
+        </h1>
+        <p class="hero-sub">Reparamos, fabricamos e instalamos. Presupuesto sin costo.</p>
+        <div class="hero-actions">
+          <a
+            href="https://wa.me/59893988427?text=Hola%2C%20quiero%20un%20presupuesto%20sin%20costo."
+            target="_blank" rel="noopener noreferrer"
+            class="btn btn-primary btn-lg"
+          >
+            Pedir presupuesto gratis
+          </a>
+          <a href="#trabajos" class="btn btn-ghost btn-lg">Ver nuestros trabajos</a>
+        </div>
+      </div>
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span class="hero-scroll-line"></span>
+        <span class="hero-scroll-label">Scroll</span>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         3. TRUST BAR
+    ═══════════════════════════════════════════════════════ -->
+    <section class="trust-bar" aria-label="Características destacadas">
+      <div class="trust-inner container">
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28"><polyline points="20 6 9 17 4 12"/></svg>
+          </span>
+          <div>
+            <strong class="trust-num">+10</strong>
+            <span class="trust-label">años de experiencia</span>
+          </div>
+        </div>
+        <div class="trust-divider" aria-hidden="true"></div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </span>
+          <div>
+            <strong class="trust-num">24 hs</strong>
+            <span class="trust-label">Urgencias disponibles</span>
+          </div>
+        </div>
+        <div class="trust-divider" aria-hidden="true"></div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+          </span>
+          <div>
+            <strong class="trust-num">Gratis</strong>
+            <span class="trust-label">Presupuesto sin costo</span>
+          </div>
+        </div>
+        <div class="trust-divider" aria-hidden="true"></div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+          </span>
+          <div>
+            <strong class="trust-num">MP</strong>
+            <span class="trust-label">Mercado Pago aceptado</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         4. SERVICIOS
+    ═══════════════════════════════════════════════════════ -->
+    <section class="services" id="servicios" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-header reveal" data-reveal>
+          <p class="section-eyebrow">Lo que hacemos</p>
+          <h2 class="section-title" id="services-title">¿Qué hacemos?</h2>
+        </div>
+        <div class="services-grid">
+
+          <article class="service-card reveal" data-reveal>
+            <div class="service-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h3 class="service-card-title">Herrería</h3>
+            <p class="service-card-desc">Fabricación y reparación de estructuras metálicas, rejas, portones y aberturas a medida.</p>
+            <a href="https://wa.me/59893988427?text=Hola%2C%20necesito%20información%20sobre%20herrería." target="_blank" rel="noopener noreferrer" class="service-card-link">
+              Consultar →
+            </a>
+          </article>
+
+          <article class="service-card service-card--featured reveal" data-reveal>
+            <div class="service-card-badge">Más solicitado</div>
+            <div class="service-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3 class="service-card-title">Plomería y Sanitaria</h3>
+            <p class="service-card-desc">Reparación e instalación de cañerías, desagües y sistemas de agua. Trabajo garantizado.</p>
+            <a href="https://wa.me/59893988427?text=Hola%2C%20necesito%20información%20sobre%20plomería." target="_blank" rel="noopener noreferrer" class="service-card-link">
+              Consultar →
+            </a>
+          </article>
+
+          <article class="service-card service-card--urgent reveal" data-reveal>
+            <div class="service-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+              </svg>
+            </div>
+            <h3 class="service-card-title">Urgencias 24 hs</h3>
+            <p class="service-card-desc">Atención inmediata ante emergencias, todos los días del año. Llegamos cuando más nos necesitás.</p>
+            <a href="https://wa.me/59893988427?text=URGENCIA%3A%20necesito%20atención%20inmediata." target="_blank" rel="noopener noreferrer" class="service-card-link service-card-link--urgent">
+              Llamar ahora →
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         5. GALERÍA DE TRABAJOS
+    ═══════════════════════════════════════════════════════ -->
+    <section class="gallery" id="trabajos" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-header reveal" data-reveal>
+          <p class="section-eyebrow">Resultados reales</p>
+          <h2 class="section-title" id="gallery-title">Nuestros trabajos</h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal" data-reveal>
+            <img src="assets/img/work-1.jpg" alt="Puerta de hierro fabricada a medida" loading="lazy" decoding="async" />
+            <figcaption>Puertas de hierro</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-reveal>
+            <img src="assets/img/work-2.jpg" alt="Estructura metálica de construcción" loading="lazy" decoding="async" />
+            <figcaption>Estructuras metálicas</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-reveal>
+            <img src="assets/img/work-3.jpg" alt="Instalación de cañerías y plomería" loading="lazy" decoding="async" />
+            <figcaption>Plomería e instalaciones</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-reveal>
+            <img src="assets/img/work-4.jpg" alt="Puerta de metal fabricada a medida" loading="lazy" decoding="async" />
+            <figcaption>Puertas a medida</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-reveal>
+            <img src="assets/img/work-5.jpg" alt="Baranda de hierro en escalera" loading="lazy" decoding="async" />
+            <figcaption>Barandas y escaleras</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-reveal>
+            <img src="assets/img/work-6.jpg" alt="Trabajo de soldadura en taller" loading="lazy" decoding="async" />
+            <figcaption>Taller y soldadura</figcaption>
+          </figure>
+        </div>
+        <div class="gallery-footer reveal" data-reveal>
+          <p class="gallery-ig-text">Seguinos en Instagram para ver más trabajos</p>
+          <a
+            href="https://www.instagram.com/herreriaysanitariafb_uy"
+            target="_blank" rel="noopener noreferrer"
+            class="gallery-ig-link"
+            aria-label="Visitar Instagram de Herrería y Sanitaria FB"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            @herreriaysanitariafb_uy
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         6. POR QUÉ ELEGIRNOS
+    ═══════════════════════════════════════════════════════ -->
+    <section class="why" id="por-que" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-header reveal" data-reveal>
+          <p class="section-eyebrow">Nuestra garantía</p>
+          <h2 class="section-title" id="why-title">¿Por qué confiar en nosotros?</h2>
+        </div>
+        <div class="why-grid">
+
+          <div class="why-item reveal" data-reveal>
+            <div class="why-num" aria-hidden="true">01</div>
+            <div class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="36" height="36"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3 class="why-title-item">Personal altamente capacitado</h3>
+            <p class="why-desc">Profesionales con años de experiencia en herrería estructural, plomería y obras de reformas.</p>
+          </div>
+
+          <div class="why-item reveal" data-reveal>
+            <div class="why-num" aria-hidden="true">02</div>
+            <div class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="36" height="36"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="why-title-item">Materiales de primera calidad</h3>
+            <p class="why-desc">Trabajamos solo con materiales homologados y proveedores de confianza para garantizar durabilidad.</p>
+          </div>
+
+          <div class="why-item reveal" data-reveal>
+            <div class="why-num" aria-hidden="true">03</div>
+            <div class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="36" height="36"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+            </div>
+            <h3 class="why-title-item">Proyectos a medida</h3>
+            <p class="why-desc">Cada trabajo es único. Escuchamos tus necesidades y diseñamos la solución perfecta para tu proyecto.</p>
+          </div>
+
+          <div class="why-item reveal" data-reveal>
+            <div class="why-num" aria-hidden="true">04</div>
+            <div class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="36" height="36"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h3 class="why-title-item">Elegancia y durabilidad garantizada</h3>
+            <p class="why-desc">Terminaciones prolijas y resistentes que combinan estética y funcionalidad para el largo plazo.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         7. TESTIMONIOS
+    ═══════════════════════════════════════════════════════ -->
+    <section class="testimonials" id="testimonios" aria-labelledby="testi-title">
+      <div class="container">
+        <div class="section-header reveal" data-reveal>
+          <p class="section-eyebrow">Clientes satisfechos</p>
+          <h2 class="section-title" id="testi-title">Lo que dicen nuestros clientes</h2>
+        </div>
+        <div class="testi-grid" data-testimonials>
+
+          <article class="testi-card reveal" data-reveal>
+            <div class="testi-stars" aria-label="5 estrellas">
+              ★★★★★
+            </div>
+            <blockquote class="testi-text">
+              "Excelente trabajo en la reja del patio. Muy prolijo, puntual y el precio fue justo. Los recomiendo sin dudarlo."
+            </blockquote>
+            <footer class="testi-author">
+              <div class="testi-avatar" aria-hidden="true">R</div>
+              <div>
+                <strong class="testi-name">Rodrigo M.</strong>
+                <span class="testi-location">Montevideo</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testi-card reveal" data-reveal>
+            <div class="testi-stars" aria-label="5 estrellas">
+              ★★★★★
+            </div>
+            <blockquote class="testi-text">
+              "Llamé a las 11 de la noche por una pérdida de agua y llegaron en menos de una hora. Profesionales de verdad, gracias."
+            </blockquote>
+            <footer class="testi-author">
+              <div class="testi-avatar" aria-hidden="true">L</div>
+              <div>
+                <strong class="testi-name">Laura C.</strong>
+                <span class="testi-location">Montevideo</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testi-card reveal" data-reveal>
+            <div class="testi-stars" aria-label="5 estrellas">
+              ★★★★★
+            </div>
+            <blockquote class="testi-text">
+              "Me hicieron el portón de entrada a medida. Quedó impecable y muy resistente. Muy buena atención desde el presupuesto hasta el final."
+            </blockquote>
+            <footer class="testi-author">
+              <div class="testi-avatar" aria-hidden="true">M</div>
+              <div>
+                <strong class="testi-name">Martín O.</strong>
+                <span class="testi-location">Montevideo</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testi-card reveal" data-reveal>
+            <div class="testi-stars" aria-label="5 estrellas">
+              ★★★★★
+            </div>
+            <blockquote class="testi-text">
+              "Les encargué las rejas de toda la planta baja. Trabajaron rápido, dejaron todo limpio y el resultado fue excelente. Sin dudas los vuelvo a llamar."
+            </blockquote>
+            <footer class="testi-author">
+              <div class="testi-avatar" aria-hidden="true">S</div>
+              <div>
+                <strong class="testi-name">Sofía P.</strong>
+                <span class="testi-location">Montevideo</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testi-card reveal" data-reveal>
+            <div class="testi-stars" aria-label="5 estrellas">
+              ★★★★★
+            </div>
+            <blockquote class="testi-text">
+              "Tuve un caño roto un domingo de tarde y me atendieron al toque. En menos de dos horas ya estaba todo solucionado. Excelente servicio de urgencia."
+            </blockquote>
+            <footer class="testi-author">
+              <div class="testi-avatar" aria-hidden="true">D</div>
+              <div>
+                <strong class="testi-name">Diego F.</strong>
+                <span class="testi-location">Montevideo</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testi-card reveal" data-reveal>
+            <div class="testi-stars" aria-label="5 estrellas">
+              ★★★★★
+            </div>
+            <blockquote class="testi-text">
+              "Muy conforme con el trabajo de plomería en mi apartamento. Prolijos, honestos con el presupuesto y sin sorpresas al final. Los recomiendo totalmente."
+            </blockquote>
+            <footer class="testi-author">
+              <div class="testi-avatar" aria-hidden="true">V</div>
+              <div>
+                <strong class="testi-name">Valeria G.</strong>
+                <span class="testi-location">Montevideo</span>
+              </div>
+            </footer>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         8. CTA BANNER
+    ═══════════════════════════════════════════════════════ -->
+    <section class="cta-banner" aria-label="Llamada a la acción">
+      <div class="cta-banner-inner container">
+        <div class="cta-banner-text reveal" data-reveal>
+          <h2 class="cta-banner-title">¿Tenés una urgencia o querés un presupuesto?</h2>
+          <p class="cta-banner-sub">Contactanos ahora — sin costo.</p>
+        </div>
+        <a
+          href="https://wa.me/59893988427?text=Hola%2C%20quiero%20hacer%20una%20consulta."
+          target="_blank" rel="noopener noreferrer"
+          class="btn btn-white btn-lg reveal"
+          data-reveal
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Escribir por WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         9. CONTACTO
+    ═══════════════════════════════════════════════════════ -->
+    <section class="contact" id="contacto" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header reveal" data-reveal>
+          <p class="section-eyebrow">Estamos para vos</p>
+          <h2 class="section-title" id="contact-title">Escribinos</h2>
+        </div>
+        <div class="contact-grid">
+
+          <!-- Form -->
+          <div class="contact-form-wrap reveal" data-reveal>
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="f-name" class="form-label">Nombre <span aria-hidden="true">*</span></label>
+                <input type="text" id="f-name" name="nombre" class="form-input" placeholder="Tu nombre" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="f-phone" class="form-label">Teléfono <span aria-hidden="true">*</span></label>
+                <input type="tel" id="f-phone" name="telefono" class="form-input" placeholder="+598 9X XXX XXX" required autocomplete="tel" />
+              </div>
+              <div class="form-group">
+                <label for="f-service" class="form-label">Tipo de servicio</label>
+                <select id="f-service" name="servicio" class="form-input form-select">
+                  <option value="" disabled selected>Seleccioná una opción</option>
+                  <option value="Herrería">Herrería</option>
+                  <option value="Plomería">Plomería</option>
+                  <option value="Urgencia">Urgencia 24 hs</option>
+                  <option value="Otro">Otro</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="f-message" class="form-label">Mensaje</label>
+                <textarea id="f-message" name="mensaje" class="form-input form-textarea" rows="4" placeholder="Contanos qué necesitás…"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg btn-full" id="form-submit">
+                <span class="btn-label">Enviar consulta</span>
+                <span class="btn-sending" aria-hidden="true" style="display:none">Enviando…</span>
+              </button>
+              <p class="form-note">También podés escribirnos directamente por WhatsApp.</p>
+            </form>
+          </div>
+
+          <!-- Info -->
+          <div class="contact-info reveal" data-reveal>
+            <div class="contact-info-item">
+              <div class="contact-info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.18 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6.29 6.29l1.14-1.14a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <strong>Teléfono</strong>
+                <a href="tel:+59893988427" class="contact-info-link">+598 93 988 427</a>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              </div>
+              <div>
+                <strong>WhatsApp</strong>
+                <a href="https://wa.me/59893988427" target="_blank" rel="noopener noreferrer" class="contact-info-link">+598 93 988 427</a>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              </div>
+              <div>
+                <strong>Instagram</strong>
+                <a href="https://www.instagram.com/herreriaysanitariafb_uy" target="_blank" rel="noopener noreferrer" class="contact-info-link">@herreriaysanitariafb_uy</a>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <strong>Zona de cobertura</strong>
+                <span class="contact-info-text">Montevideo, Uruguay</span>
+              </div>
+            </div>
+            <div class="contact-urgency-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <div>
+                <strong>Urgencias 24 hs</strong>
+                <p>Atendemos emergencias todos los días del año, incluyendo fines de semana y feriados.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════════════
+       10. FOOTER
+  ═══════════════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner container">
+      <div class="footer-col footer-brand">
+        <a href="#inicio" class="footer-logo" aria-label="Herrería y Sanitaria FB — volver al inicio">
+          <span class="footer-logo-icon" aria-hidden="true">⚙</span>
+          <span>Herrería &amp; Sanitaria <strong>FB</strong></span>
+        </a>
+        <p class="footer-tagline">Reparamos, fabricamos e instalamos — con garantía.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/herreriaysanitariafb_uy" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="https://wa.me/59893988427" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-col-title">Servicios</h3>
+        <ul class="footer-links">
+          <li><a href="#servicios" class="footer-link">Herrería</a></li>
+          <li><a href="#servicios" class="footer-link">Plomería y Sanitaria</a></li>
+          <li><a href="#servicios" class="footer-link">Urgencias 24 hs</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-col-title">Empresa</h3>
+        <ul class="footer-links">
+          <li><a href="#por-que" class="footer-link">Por qué elegirnos</a></li>
+          <li><a href="#trabajos" class="footer-link">Galería de trabajos</a></li>
+          <li><a href="#contacto" class="footer-link">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-col-title">Contacto</h3>
+        <ul class="footer-links">
+          <li><a href="tel:+59893988427" class="footer-link">+598 93 988 427</a></li>
+          <li><span class="footer-text">Montevideo, Uruguay</span></li>
+          <li>
+            <span class="footer-mp">
+              <svg viewBox="0 0 40 24" fill="none" width="40" height="24" aria-label="Mercado Pago aceptado">
+                <rect width="40" height="24" rx="4" fill="#009EE3"/>
+                <text x="5" y="17" font-family="Inter,sans-serif" font-size="9" font-weight="700" fill="white">Mercado</text>
+                <text x="5" y="17" font-family="Inter,sans-serif" font-size="9" font-weight="700" fill="white" dy="0">Mercado</text>
+              </svg>
+              <span>Mercado Pago</span>
+            </span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p class="footer-copy">© 2025 Herrería y Sanitaria FB — Montevideo, Uruguay. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante (siempre visible) -->
+  <a
+    href="https://wa.me/59893988427?text=Hola%2C%20quiero%20hacer%20una%20consulta."
+    target="_blank" rel="noopener noreferrer"
+    class="wa-float"
+    aria-label="Contactar por WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="wa-float-label">¿En qué te ayudamos?</span>
+  </a>
+
+  <!-- Scripts -->
+  <script defer src="lib/gsap.min.js"></script>
+  <script defer src="lib/ScrollTrigger.min.js"></script>
+  <script defer src="lib/manifest.js"></script>
+  <script defer src="main.js?v=20260518"></script>
+</body>
+</html>

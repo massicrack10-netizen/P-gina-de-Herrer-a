@@ -1,0 +1,167 @@
+{
+  "hero": {
+    "src": "assets/img/hero.jpg",
+    "title": "NORWEGIAN SEA (July 7, 2021)",
+    "creator": "chimpwithcan",
+    "creator_url": "https://www.flickr.com/photos/188454520@N02",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://www.rawpixel.com/image/8735035/photo-image-public-domain-person-man",
+    "source": "rawpixel"
+  },
+  "work-1": {
+    "src": "assets/img/work-1.jpg",
+    "title": "Fleur-de-lis",
+    "creator": "Elsie esq.",
+    "creator_url": "https://www.flickr.com/photos/61132483@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/61132483@N00/485357732",
+    "source": "flickr"
+  },
+  "work-2": {
+    "src": "assets/img/work-2.jpg",
+    "title": "Strung Out Art: Calatrava Bridge",
+    "creator": "GollyGforce - Living My Worst Nightmare",
+    "creator_url": "https://www.flickr.com/photos/20581458@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/20581458@N00/14620949840",
+    "source": "flickr"
+  },
+  "work-3": {
+    "src": "assets/img/work-3.jpg",
+    "title": "Work Desk",
+    "creator": "William Herron",
+    "creator_url": "https://www.flickr.com/photos/76348994@N06",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/76348994@N06/8208927079",
+    "source": "flickr"
+  },
+  "work-4": {
+    "src": "assets/img/work-4.jpg",
+    "title": "door loudspeaker cover Ford Falcon XT",
+    "creator": "Mr Thinktank",
+    "creator_url": "https://www.flickr.com/photos/34621580@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/34621580@N00/4047828077",
+    "source": "flickr"
+  },
+  "work-5": {
+    "src": "assets/img/work-5.jpg",
+    "title": "december 2013, wallpaper calendar",
+    "creator": "nevil zaveri (thank you for 20+M views:)",
+    "creator_url": "https://www.flickr.com/photos/43109416@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/43109416@N00/8368498487",
+    "source": "flickr"
+  },
+  "work-6": {
+    "src": "assets/img/work-6.jpg",
+    "title": "A wedge on a newly constructed support for preassure tanks 2",
+    "creator": "AnnSophieQ",
+    "creator_url": "https://www.flickr.com/photos/141281588@N05",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/141281588@N05/54361248687",
+    "source": "flickr"
+  },
+  "work-4-new": {
+    "src": "assets/img/work-4-new.jpg",
+    "title": "Roof department - Trumbull Steel 1913",
+    "creator": "Tim Evanson",
+    "creator_url": "https://www.flickr.com/photos/23165290@N00",
+    "license": "pdm",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/23165290@N00/55220534722",
+    "source": "flickr"
+  },
+  "work-2-new": {
+    "src": "assets/img/work-2-new.jpg",
+    "title": "Roof department - Trumbull Steel 1913",
+    "creator": "Tim Evanson",
+    "creator_url": "https://www.flickr.com/photos/23165290@N00",
+    "license": "pdm",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/23165290@N00/55220534722",
+    "source": "flickr"
+  },
+  "work-1-new": {
+    "src": "assets/img/work-1-new.jpg",
+    "title": "Metal gated, Cormore old forge",
+    "creator": "Kenneth Allen",
+    "creator_url": "https://geograph.org.uk/profile/2282",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "http://www.geograph.ie/photo/3074435",
+    "source": "geographorguk"
+  },
+  "work-1-v2": {
+    "src": "assets/img/work-1-v2.jpg",
+    "title": "Hate Mail",
+    "creator": "TerryJohnston",
+    "creator_url": "https://www.flickr.com/photos/61172365@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/61172365@N00/348518831",
+    "source": "flickr"
+  },
+  "work-1-v3": {
+    "src": "assets/img/work-1-v3.jpg",
+    "title": "HMS Somerset",
+    "creator": "failing_angel",
+    "creator_url": "https://www.flickr.com/photos/11561957@N06",
+    "license": "by-nc-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/11561957@N06/46281522035",
+    "source": "flickr"
+  },
+  "work-1-try1": {
+    "src": "assets/img/work-1-try1.jpg",
+    "title": "'Puffing Billy' - Welcome to Wylam road sign",
+    "creator": "Andrew Curtis",
+    "creator_url": "http://%geograph.org.uk/profile/32242",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.geograph.org.uk/photo/1123205",
+    "source": "geographorguk"
+  },
+  "work-1-try2": {
+    "src": "assets/img/work-1-try2.jpg",
+    "title": "metal,twigs,and two black bone handmade necklaces",
+    "creator": "denise carbonell",
+    "creator_url": "https://www.flickr.com/photos/11574896@N03",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/11574896@N03/1297402720",
+    "source": "flickr"
+  },
+  "work-1-try3": {
+    "src": "assets/img/work-1-try3.jpg",
+    "title": "Leamington Spa Station",
+    "creator": "ell brown",
+    "creator_url": "https://www.flickr.com/photos/39415781@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/39415781@N06/6269790531",
+    "source": "flickr"
+  }
+}
